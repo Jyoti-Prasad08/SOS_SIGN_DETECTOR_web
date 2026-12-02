@@ -88,7 +88,7 @@ async def test_backend():
     print("    [PASS] Alert history returned successfully.\n")
 
     print("==========================================")
-    print("   ALL BACKEND TESTS PASSED SUCCESSFULLY! ")
+    print("  ALL BACKEND TESTS PASSED SUCCESSFULLY!  ")
     print("==========================================")
 
 if __name__ == "__main__":
